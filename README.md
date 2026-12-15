@@ -9,9 +9,9 @@ is van ons; de bron staat er altijd naast, zodat je het zelf kunt nalezen.
 Dit is geen juridisch advies en geen volledige wettekst. Voor de geldende tekst van een artikel kijk je in de officiële
 publicatie, niet hier.
 
-## Wat erin zit
+## Inhoud van de repository
 
-| Bestand | Inhoud |
+| Bestandspad | Omschrijving |
 |---|---|
 | `data/regels.json` | Alle regels, gesorteerd op volgorde van invoering. |
 | `data/regels.csv` | Dezelfde rijen als CSV (UTF-8, komma, lijsten gescheiden door `;`). |
@@ -20,7 +20,7 @@ publicatie, niet hier.
 
 Velden per rij:
 
-| Veld | Betekenis |
+| Veldnaam | Uitleg |
 |---|---|
 | `id` | Vaste naam van de rij, bijvoorbeeld `orka-2ab-lid-1-ongerichte-reclame-2023`. |
 | `type` | `regel` (bindend), `uitleg` (beleidsregel van de toezichthouder) of `aankondiging` (nog geen regel). |
@@ -46,7 +46,7 @@ daarover zegt, staat als `uitleg`, en wat een ministerie alleen aankondigt als `
 Niet opgenomen: de reclamecodes van de branche, regels uit de Mediawet die buiten de kansspelregels vallen, en alles wat we
 niet in een officiële publicatie konden nalezen.
 
-## Zo houden we het actueel
+## Controle en onderhoud
 
 ```
 python -I scripts/bijwerken.py --valideer      # opbouw van data/regels.json controleren, zonder netwerk
@@ -67,8 +67,8 @@ Tests: `python -m unittest discover -s tests`.
 - Alle regels komen uit publicaties op [officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/) en uit
   nieuwsberichten van de [Rijksoverheid](https://www.rijksoverheid.nl/). We lezen alleen losse publicaties en kopiëren geen
   tekst; de formuleringen in `regel` zijn van ons.
-- Gegevens en tekst: [Creative Commons Naamsvermelding 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-  Code: [MIT](LICENSE).
+- Voor de gegevens en de tekst geldt [CC BY 4.0 (Naamsvermelding)](https://creativecommons.org/licenses/by/4.0/); voor de
+  code de [MIT-licentie](LICENSE).
 - Geef bij hergebruik de bron: “onlinecasinozondercruks.io, naar officiële publicaties”.
 
 Aanvullingen en correcties zijn welkom via een issue of pull request; geef er de officiële publicatie bij. In deze repository
