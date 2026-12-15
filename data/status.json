@@ -1,0 +1,151 @@
+{
+  "gecontroleerd_op": "2026-12-15",
+  "regels": 18,
+  "in_orde": 18,
+  "resultaat": [
+    {
+      "id": "wok-4a-risicotekst-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2019-127.html",
+      "http": 200,
+      "zin_gevonden": true,
+      "aanvullende_bronnen": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2021-45.html",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "bwrvk-2-lid-4-geen-18-24-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2021-37.html",
+      "http": 200,
+      "zin_gevonden": true,
+      "aanvullende_bronnen": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2021-45.html",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "bwrvk-2a-bonusregels-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2021-37.html",
+      "http": 200,
+      "zin_gevonden": true,
+      "aanvullende_bronnen": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2021-45.html",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "bwrvk-3-sportwedstrijden-andere-spellen-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2021-37.html",
+      "http": 200,
+      "zin_gevonden": true,
+      "aanvullende_bronnen": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2021-45.html",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "bwrvk-3a-reclame-en-risicoanalyse-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2021-37.html",
+      "http": 200,
+      "zin_gevonden": true,
+      "aanvullende_bronnen": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stb-2021-45.html",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "id": "regeling-4-rolmodellen-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2021-4507.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "regeling-5-geen-reclame-bij-preventie-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2021-4507.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "regeling-6-bonus-na-maatregel-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2021-4507.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "beleidsregels-verantwoord-spelen-2021",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2021-13410.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "regeling-4-rolmodellen-risicospellen-2022",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2021-48023.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "aankondiging-ongerichte-reclame-2022",
+      "bron_url": "https://www.rijksoverheid.nl/actueel/nieuws/2022/07/08/verbod-op-ongerichte-gokreclames-en-sponsoring",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "orka-2ab-lid-1-ongerichte-reclame-2023",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2023-120.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "orka-2ab-lid-2-internet-voorwaarden-2023",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2023-120.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "orka-2ab-lid-3-andere-vergunninghouders-2023",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2023-120.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "orka-overgangsrecht-sponsoring-2023",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stb-2023-120.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "beleidsregel-verantwoord-spelen-2024",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-18177.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "regeling-5-spelersprofiel-2024",
+      "bron_url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-19648.html",
+      "http": 200,
+      "zin_gevonden": true
+    },
+    {
+      "id": "orka-sportsponsoring-verbod-2025",
+      "bron_url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/30/nieuwe-wetten-justitie-en-veiligheid-per-1-juli-2025",
+      "http": 200,
+      "zin_gevonden": true,
+      "aanvullende_bronnen": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1591.html",
+          "http": 200
+        }
+      ]
+    }
+  ]
+}
